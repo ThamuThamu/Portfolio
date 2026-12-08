@@ -1,120 +1,68 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Thamu G — final-year MCA student, software developer and data science enthusiast">
-  <title>Thamu G - Personal Website</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="icon" href="profile.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080C14" />
+    <title>Thamu G — Python Developer | Machine Learning | Computer Vision</title>
+    <meta
+      name="description"
+      content="Portfolio of Thamu G — MCA student (2025–2027) building practical Python backends, real-time computer vision pipelines, and local AI applications."
+    />
 
-  <header class="site-header">
-    <div class="header-inner">
-      <img src="photo.jpg" alt="Photo of Thamu G" class="avatar">
-      <div class="intro">
-        <h1>Thamu G</h1>
-        <p class="tagline">Final-year MCA student · Software developer · Data science enthusiast</p>
-        <a class="cta" href="#projects">View Projects</a>
-      </div>
-    </div>
-  </header>
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thamuthamu.github.io/Portfolio/" />
+    <meta
+      property="og:title"
+      content="Thamu G — Python Developer | Machine Learning | Computer Vision"
+    />
+    <meta
+      property="og:description"
+      content="Building Intelligent Systems. Explore real-time computer vision, FastAPI backends, and local AI projects by Thamu G."
+    />
 
-  <nav class="site-nav" aria-label="Primary">
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#academics">Academics</a>
-    <a href="#hobbies">Hobbies</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Thamu G — Python Developer | Machine Learning | Computer Vision"
+    />
+    <meta
+      name="twitter:description"
+      content="Building Intelligent Systems. Explore real-time computer vision, FastAPI backends, and local AI projects by Thamu G."
+    />
 
-  <main id="main-content">
-    <section id="about" class="container">
-      <h2>About Me</h2>
-      <p>I&rsquo;m a final-year MCA student — passionate about software development and data science. I enjoy building small web apps and analyzing data to find useful insights.</p>
-    </section>
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <section id="projects" class="container">
-      <h2>Selected Projects</h2>
-      <div class="grid projects-grid">
-        <article class="card">
-          <h3>Heart Disease Prediction</h3>
-          <p>A machine learning model to predict the likelihood of heart disease based on patient data.</p>
-        </article>
-        <article class="card">
-          <h3>Farmer Expense Tracker</h3>
-          <p>An Android app for tracking expenses of farmers.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="academics" class="container">
-      <h2>Academic Background</h2>
-      <div class="table-wrap">
-        <table class="academics-table" aria-describedby="academics-desc">
-          <caption id="academics-desc" class="sr-only">Degrees, institutions and years</caption>
-          <thead>
-            <tr>
-              <th scope="col">Degree</th>
-              <th scope="col">Institution</th>
-              <th scope="col">Year</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>MCA</td>
-              <td>Bharathiar University</td>
-              <td>2025–2027</td>
-            </tr>
-            <tr>
-              <td>BCA</td>
-              <td>Paavendhar College Of Arts & Science</td>
-              <td>2022–2025</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="hobbies" class="container">
-      <h2>Hobbies</h2>
-      <ul class="hobby-list">
-        <li>Sprint athletics</li>
-        <li>Music</li>
-        <li>Kho Kho</li>
-      </ul>
-    </section>
-
-    <section id="contact" class="container">
-      <h2>Contact Me</h2>
-      <form action="#" method="post" class="contact-form">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" required>
-
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4" required></textarea>
-
-        <button type="submit" class="btn-primary">Send</button>
-      </form>
-    </section>
-  </main>
-
-  <footer class="container" style="padding:24px 20px;text-align:center;color:var(--muted)">
-    © <span id="year"></span> Thamu G — Built with HTML & CSS
-  </footer>
-
-  <script>
-    
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-
-</body>
+    <!-- GitHub Pages SPA route restoration -->
+    <script>
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(
+            null,
+            '',
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body class="bg-[#080C14] text-slate-100 antialiased selection:bg-[#22D3EE]/25 selection:text-[#22D3EE]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
